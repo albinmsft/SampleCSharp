@@ -1,0 +1,20 @@
+{
+  "name": "securecopilot-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "node dist/server.js",
+    "build": "tsc -p tsconfig.json",
+    "lint": "echo \"(add eslint later)\""
+  },
+  "dependencies": {
+    "@copilot-extensions/preview-sdk": "^0.0.0",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "tsx": "^4.16.0",
+    "typescript": "^5.6.3"
+  }
+}

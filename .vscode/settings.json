@@ -1,0 +1,6 @@
+{
+  "files.eol": "\n",
+  "editor.formatOnSave": true,
+  "typescript.tsdk": "agent/node_modules/typescript/lib",
+  "dotnet.defaultSolution": "samples-dotnet/Samples.sln"
+}
